@@ -1,4 +1,3 @@
-// CATÁLOGO CENTRAL PLEGADERA: edita aquí precios y enlaces. null significa dato pendiente.
 window.PLEGADERA_CATALOGO = {
   "beowulf": {
     "titulo": "Beowulf",
@@ -8,7 +7,7 @@ window.PLEGADERA_CATALOGO = {
     "portada": "beowulf.png",
     "edicion": {
       "formato_digital": "PDF",
-      "formato_impreso": "Por confirmar",
+      "formato_impreso": "Edición impresa por encargo",
       "paginas": 144
     },
     "venta": {
@@ -18,95 +17,7 @@ window.PLEGADERA_CATALOGO = {
       },
       "impresa": {
         "precio_clp": 13990,
-        "url_consulta": null
-      }
-    }
-  },
-  "runas-futhark": {
-    "titulo": "El antiguo oráculo de las runas Futhark",
-    "subtitulo": "",
-    "coleccion": "Esoterismo histórico",
-    "autor": null,
-    "portada": null,
-    "edicion": {
-      "formato_digital": "Por confirmar",
-      "formato_impreso": "Por confirmar",
-      "paginas": null
-    },
-    "venta": {
-      "digital": {
-        "precio_clp": null,
-        "url": null
-      },
-      "impresa": {
-        "precio_clp": null,
-        "url_consulta": null
-      }
-    }
-  },
-  "aconcagua-a-fuego-lento": {
-    "titulo": "Aconcagua a Fuego Lento",
-    "subtitulo": "",
-    "coleccion": "Patrimonio y gastronomía",
-    "autor": null,
-    "portada": null,
-    "edicion": {
-      "formato_digital": "Por confirmar",
-      "formato_impreso": "Por confirmar",
-      "paginas": null
-    },
-    "venta": {
-      "digital": {
-        "precio_clp": null,
-        "url": null
-      },
-      "impresa": {
-        "precio_clp": null,
-        "url_consulta": null
-      }
-    }
-  },
-  "agenda-magica-2027": {
-    "titulo": "Agenda Mágica 2027",
-    "subtitulo": "",
-    "coleccion": "Esoterismo",
-    "autor": null,
-    "portada": null,
-    "edicion": {
-      "formato_digital": "Por confirmar",
-      "formato_impreso": "Por confirmar",
-      "paginas": null
-    },
-    "venta": {
-      "digital": {
-        "precio_clp": null,
-        "url": null
-      },
-      "impresa": {
-        "precio_clp": null,
-        "url_consulta": null
-      }
-    }
-  },
-  "correspondencias-magicas": {
-    "titulo": "Correspondencias Mágicas",
-    "subtitulo": "",
-    "coleccion": "Esoterismo",
-    "autor": null,
-    "portada": null,
-    "edicion": {
-      "formato_digital": "Por confirmar",
-      "formato_impreso": "Por confirmar",
-      "paginas": null
-    },
-    "venta": {
-      "digital": {
-        "precio_clp": null,
-        "url": null
-      },
-      "impresa": {
-        "precio_clp": null,
-        "url_consulta": null
+        "url_consulta": "https://wa.me/56981522111?text=Hola%2C%20quisiera%20consultar%20por%20la%20edici%C3%B3n%20impresa%20de%20Beowulf%20de%20Plegadera%20Ediciones."
       }
     }
   }
